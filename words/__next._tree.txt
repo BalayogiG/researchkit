@@ -1,4 +1,0 @@
-:HL["/researchkit/_next/static/css/86ebe43d0acdaf62.css","style"]
-2:[["children",{"s":"__PAGE__","h":160}]]
-1:[["children",{"s":{"n":"slug","t":"d","k":"words","s":["_not-found","_global-error"]},"h":96,"c":"$Q2"}]]
-0:{"b":"Rdhg-VwgjhF2ScTmrJ2jz","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

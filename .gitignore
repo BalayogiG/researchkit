@@ -1,0 +1,25 @@
+node_modules
+.next
+.venv
+out
+.env
+__pycache__
+.pytest_cache
+test-results
+*.tsbuildinfo
+
+compose.override.yaml
+.pages-python
+.pages-site
+.ruff_cache
+
+# Generated from tracked sources and dependencies
+next-env.d.ts
+public/pdf.worker.min.mjs
+public/LICENSE.txt
+tools/styles.json
+.env.*
+!.env.example
+*.log
+playwright-report/
+.DS_Store

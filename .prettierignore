@@ -1,0 +1,8 @@
+out
+.next
+.venv
+tools/styles.json
+public
+
+.pages-site
+.pages-python
